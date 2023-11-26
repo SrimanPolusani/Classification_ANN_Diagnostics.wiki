@@ -6,7 +6,7 @@ This project runs diagnostics for Artificial Neural Networks for classification.
 * Frameworks & Modules: TensorFlow, Keras, Matplotlib, NumPy
 * Programming Language: Python 3 
 # Results
-### Classification Error of training set and cross-verification set
+### Classification error of training set and cross-verification set
  * Results: Train, CV
  * Model 1: 0.05833, 0.17500
  * Model 2: 0.06667, 0.15000
