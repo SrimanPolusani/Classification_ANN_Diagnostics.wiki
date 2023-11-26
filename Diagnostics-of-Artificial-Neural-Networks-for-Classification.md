@@ -15,7 +15,7 @@ This project runs diagnostics for Artificial Neural Networks for classification.
  * Results: Train, CV, Test
  * Model 3: 0.0500, 0.1500, 0.1750
 # Code 
-main.py
+1. main.py
 ```Python
 # Import Statements
 import numpy as np
